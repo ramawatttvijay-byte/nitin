@@ -112,35 +112,30 @@ p{margin:0}img{display:block;max-width:100%}button{font:inherit;color:inherit}
 .rhead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:72px 0 22px}
 .rhead h3{font-size:clamp(24px,2.6vw,30px)}
 .rhead p{color:var(--mute);font-size:16px;margin-top:6px}
-.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.rc{position:relative;display:flex;flex-direction:column;background:#fff;border-radius:var(--r);padding:28px;overflow:hidden;transition:transform .55s var(--ease),box-shadow .55s var(--ease)}
-.rc:hover{transform:translateY(-6px);box-shadow:0 34px 70px -34px rgba(0,0,0,.3)}
-.rc::before{content:"";position:absolute;inset:0 0 auto;height:120px;background:var(--tint);opacity:.55;transition:opacity .5s}
-.rc:hover::before{opacity:.8}
+.res{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));justify-content:start;align-items:start;gap:16px}
+.rc{position:relative;display:flex;flex-direction:column;background:#fff;border-radius:22px;padding:20px;overflow:hidden;border:1px solid rgba(0,0,0,.05);transition:transform .55s var(--ease),box-shadow .55s var(--ease)}
+.rc:hover{transform:translateY(-5px);box-shadow:0 30px 60px -32px rgba(0,0,0,.3)}
+.rc::before{content:"";position:absolute;inset:0 0 auto;height:86px;background:var(--tint);opacity:.6;transition:opacity .5s}
+.rc:hover::before{opacity:.9}
 .rc>*{position:relative}
-.rc .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:56px}
-.type{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.06)}
-.kw{font-size:12px;font-weight:600;color:var(--mute);background:rgba(255,255,255,.7);padding:6px 10px;border-radius:999px;white-space:nowrap}
-.rc h4{margin:0 0 8px;font-size:21px;letter-spacing:-.025em;line-height:1.2}
-.rc p{color:var(--mute);font-size:15px;line-height:1.5}
-.vlist{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}
-.vlist a,.vlist span{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;background:var(--alt);color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;transition:background .25s,transform .35s var(--ease)}
-.vlist a:hover{background:#ebebef;transform:translateX(3px)}
-.vlist i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
-.vlist span{color:var(--soft)}.vlist span i{background:#c7c7cc}
-.rc .go{margin-top:auto;padding-top:22px}
-.doc{position:relative;height:118px;margin-top:20px;display:flex;justify-content:center;align-items:flex-end;overflow:hidden;border-radius:16px;background:var(--alt)}
-.doc span{position:absolute;bottom:-18px;width:44%;height:120px;border-radius:10px;background:#fff;box-shadow:0 10px 24px -12px rgba(0,0,0,.25);padding:14px 12px;transition:transform .6s var(--ease)}
-.doc span:nth-child(1){transform:translateX(-34%) rotate(-8deg);opacity:.7}
-.doc span:nth-child(2){transform:translateX(34%) rotate(7deg);opacity:.7}
-.doc span:nth-child(3){transform:translateY(0)}
-.rc:hover .doc span:nth-child(1){transform:translateX(-46%) rotate(-12deg)}
-.rc:hover .doc span:nth-child(2){transform:translateX(46%) rotate(11deg)}
-.rc:hover .doc span:nth-child(3){transform:translateY(-8px)}
-.doc i{display:block;height:6px;border-radius:3px;background:#e8e8ed;margin-bottom:7px}
-.doc i:first-child{width:60%;height:8px;background:var(--dc,#e5484d);opacity:.8}
-.doc i:nth-child(3){width:80%}.doc i:nth-child(5){width:50%}
-.rc .btn{width:100%;min-height:46px;font-size:16px}
+.rc .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}
+.type{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600}
+.type .ti{width:34px;height:34px;border-radius:11px;background:#fff;display:grid;place-items:center;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.kw{font-size:11.5px;font-weight:600;color:var(--ink);background:rgba(255,255,255,.85);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.rc h4{margin:0 0 4px;font-size:18px;letter-spacing:-.02em;line-height:1.25}
+.rc p{color:var(--mute);font-size:14px;line-height:1.45}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.meta span{font-size:12px;font-weight:500;color:var(--ink);background:var(--alt);padding:4px 10px;border-radius:999px}
+.vlist{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:4px;counter-reset:v}
+.vlist a{display:flex;align-items:center;gap:10px;padding:7px 10px 7px 7px;border-radius:12px;background:var(--alt);color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:500;line-height:1.3;transition:background .25s,transform .35s var(--ease)}
+.vlist a:hover{background:#e8f1fc;transform:translateX(3px)}
+.vlist .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:11px;font-weight:700}
+.vlist a:hover .n{background:var(--blue)}
+.vlist .tt{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vlist .pl{flex:none;opacity:.35;transition:opacity .25s}
+.vlist a:hover .pl{opacity:1}
+.rc .go{margin-top:16px}
+.rc .btn{width:100%;min-height:46px;font-size:15.5px}
 .btn.off{background:var(--alt);color:var(--soft);pointer-events:none}
 
 /* about */
@@ -348,7 +343,7 @@ footer a{color:var(--mute);text-decoration:none}footer a:hover{color:var(--ink)}
   .chip.c3{display:none}
   .focus{grid-template-columns:minmax(0,1fr);gap:8px}
   .focus div{padding:12px 14px}
-  .rc .top{margin-bottom:34px}
+  .rc .top{margin-bottom:14px}
   .grid2{gap:16px 12px}
   .mcta{display:flex}
   footer{padding-bottom:110px}
@@ -401,14 +396,9 @@ footer a{color:var(--mute);text-decoration:none}footer a:hover{color:var(--ink)}
   .rhead p{font-size:14px;margin-top:4px}
   .res{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -18px;padding:4px 18px 8px;scroll-padding-inline:18px}
   .res::-webkit-scrollbar{display:none}
-  .rc{flex:0 0 84%;scroll-snap-align:start;padding:20px;border-radius:22px}
-  .rc .top{margin-bottom:22px}
+  .rc{flex:0 0 86%;scroll-snap-align:start;padding:18px;border-radius:20px}
   .rc h4{font-size:18px}
   .rc p{font-size:14px}
-  .doc{height:84px;margin-top:14px}
-  .vlist{margin-top:12px;gap:6px}
-  .vlist a,.vlist span{padding:8px 10px;font-size:14px}
-  .rc .go{padding-top:14px}
   .swipe{display:flex}
 
   .about{display:flex;flex-direction:column;align-items:stretch;gap:0}
@@ -525,7 +515,7 @@ footer a{color:var(--mute);text-decoration:none}footer a:hover{color:var(--ink)}
     <div class="skills" id="skillgrid"></div>
 
     <div class="rhead">
-      <div><h3 class="rv">Free resources</h3><p class="rv d1">Everything I promise in my reels, all in one place.</p></div>
+      <div><h3 class="rv">Free resources</h3><p class="rv d1">Commented on a reel? Your free PDF and videos are right here, one tap away.</p></div>
     </div>
     <div class="res" id="res"></div>
     <p class="swipe">Swipe for more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
@@ -718,11 +708,20 @@ const WHATSAPP_NUMBER = '919582908458';
 // keyword: the word people comment on your reel · link / videos[].link: your Drive or YouTube links
 // Leave a link empty ('') and its button shows "Coming soon".
 const RESOURCES = [
-  { type: 'pdf', title: 'Meta Ads Starter Guide', desc: 'Set up your first ad campaign step by step, from account to first lead.', keyword: 'PDF', link: '' },
-  { type: 'videos', title: 'Digital Skills: 3 Free Videos', desc: 'Watch these first to pick the right skill and start the right way.', keyword: 'SKILLS',
-    videos: [ { title: 'Which skill should you learn?', link: '' }, { title: 'How freelancers find clients', link: '' }, { title: 'Your first ₹ online: the plan', link: '' } ] },
-  { type: 'pdf', title: 'AI Tools Cheat Sheet', desc: 'The AI tools I use every day for content, ads and automation.', keyword: 'AI', link: '' },
+  { type: 'pdf', title: '60-Day Viral Content Plan', desc: '60 reels with ready hooks, formats and CTAs, plus the viral reel formula.', keyword: 'PDF',
+    link: 'resources/60-day-content-plan.pdf', meta: ['60 reel ideas', 'Ready hooks', '9 pages'] },
+  { type: 'videos', title: 'Become an AI Engineer: 7 Free Videos', desc: 'Watch them in this order, from Python to RAG.', keyword: 'AI',
+    videos: [
+      { title: 'Learn Python: Full Course for Beginners', link: 'https://www.youtube.com/watch?v=rfscVS0vtbw' },
+      { title: 'But What Is a Neural Network?', link: 'https://www.youtube.com/watch?v=aircAruvnKk' },
+      { title: 'Intro to Neural Networks & Backpropagation', link: 'https://www.youtube.com/watch?v=VMj-3S1tku0' },
+      { title: 'Transformers, the Tech Behind LLMs', link: 'https://www.youtube.com/watch?v=wjZofJX0v4M' },
+      { title: "Let's Build GPT From Scratch", link: 'https://www.youtube.com/watch?v=kCc8FmEb1nY' },
+      { title: 'Deep Dive into LLMs like ChatGPT', link: 'https://www.youtube.com/watch?v=7xTGNNLPyMI' },
+      { title: 'Learn RAG From Scratch', link: 'https://www.youtube.com/watch?v=sVcwVQRHIc8' },
+    ] },
 ];
+// To add a resource: copy one block above. PDFs go in /resources, or use a Google Drive link.
 
 // STUDENT VIDEO STORIES (10–15). Put videos in a "videos" folder.
 // Entries with an empty video show as "Coming soon".
@@ -767,23 +766,24 @@ document.querySelectorAll('.sk').forEach((c) => {
 });
 
 const tints = { pdf: 'linear-gradient(180deg,#ffe3e3,#fff)', videos: 'linear-gradient(180deg,#dcebff,#fff)' };
+const plI = '<svg class="pl" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>';
 $('res').innerHTML = RESOURCES.map((r, i) => {
   const isV = r.type === 'videos';
-  const badge = isV ? svg('<rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/>', '#0071e3', 15) + (r.videos || []).length + ' free videos'
-                    : svg('<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/>', '#e5484d', 15) + 'Free PDF';
+  const badge = '<span class="ti">' + (isV ? svg('<rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/>', '#0071e3', 17)
+                    : svg('<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/>', '#e5484d', 17)) + '</span>'
+                + (isV ? (r.videos || []).length + ' free videos' : 'Free PDF');
   let body = '';
   if (isV) {
-    body = '<ul class="vlist">' + (r.videos || []).map((v, n) => v.link
-      ? '<li><a href="' + esc(v.link) + '" target="_blank" rel="noopener"><i>' + playI + '</i>' + (n + 1) + '. ' + esc(v.title) + '</a></li>'
-      : '<li><span><i>' + playI + '</i>' + (n + 1) + '. ' + esc(v.title) + '</span></li>').join('') + '</ul>';
+    body = '<ol class="vlist">' + (r.videos || []).filter((v) => v.link).map((v, n) =>
+      '<li><a href="' + esc(v.link) + '" target="_blank" rel="noopener" title="' + esc(v.title) + '"><span class="n">' + (n + 1) + '</span><span class="tt">' + esc(v.title) + '</span>' + plI + '</a></li>').join('') + '</ol>';
   } else {
-    const pg = '<span><i></i><i></i><i></i><i></i><i></i></span>';
-    body = '<div class="doc" aria-hidden="true">' + pg + pg + pg + '</div><div class="go">' + (r.link ? '<a class="btn" href="' + esc(r.link) + '" target="_blank" rel="noopener">Download PDF ' + arrow + '</a>' : '<span class="btn off">Coming soon</span>') + '</div>';
+    body = (r.meta ? '<div class="meta">' + r.meta.map((m) => '<span>' + esc(m) + '</span>').join('') + '</div>' : '')
+      + (r.link ? '<div class="go"><a class="btn" href="' + esc(r.link) + '" target="_blank" rel="noopener">Get the free PDF ' + arrow + '</a></div>' : '');
   }
-  return '<article class="rc rv d' + i + '" style="--tint:' + (tints[r.type] || tints.pdf) + '">'
+  return '<article class="rc rv" style="transition-delay:' + (i * 80) + 'ms;--tint:' + (tints[r.type] || tints.pdf) + '">'
     + '<div class="top"><span class="type">' + badge + '</span>' + (r.keyword ? '<span class="kw">Comment “' + esc(r.keyword) + '”</span>' : '') + '</div>'
     + '<h4>' + esc(r.title) + '</h4><p>' + esc(r.desc) + '</p>' + body + '</article>';
-}).join('');
+}).filter(Boolean).join('');
 
 const plus = '<i><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></i>';
 $('faqlist').innerHTML = FAQ.map((f) => '<details><summary>' + esc(f[0]) + plus + '</summary><div class="a"><p>' + esc(f[1]) + '</p></div></details>').join('');
